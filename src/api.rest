@@ -1,0 +1,4 @@
+
+### ALGO
+GET http://localhost:8080/api/executors
+Accept: application/json
